@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "author": "Biometric access control project",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-pushbutton", "id": "btn1", "top": -120, "left": 20,  "attrs": { "color": "green", "key": "1", "label": "Finger 1" } },
+    { "type": "wokwi-pushbutton", "id": "btn2", "top": -120, "left": 110, "attrs": { "color": "green", "key": "2", "label": "Finger 2" } },
+    { "type": "wokwi-pushbutton", "id": "btn3", "top": -120, "left": 200, "attrs": { "color": "red",   "key": "3", "label": "Unknown" } },
+    { "type": "wokwi-led", "id": "ledg", "top": -60, "left": 330, "attrs": { "color": "limegreen" } },
+    { "type": "wokwi-led", "id": "ledr", "top": -60, "left": 390, "attrs": { "color": "red" } },
+    { "type": "wokwi-resistor", "id": "r1", "top": 20, "left": 310, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-resistor", "id": "r2", "top": 20, "left": 370, "rotate": 90, "attrs": { "value": "220" } },
+    { "type": "wokwi-lcd1602", "id": "lcd", "top": 110, "left": 330, "attrs": { "pins": "i2c" } }
+  ],
+  "connections": [
+    [ "uno:2", "btn1:1.l", "green", [] ],
+    [ "btn1:2.l", "uno:GND.1", "black", [] ],
+    [ "uno:3", "btn2:1.l", "green", [] ],
+    [ "btn2:2.l", "uno:GND.1", "black", [] ],
+    [ "uno:4", "btn3:1.l", "red", [] ],
+    [ "btn3:2.l", "uno:GND.1", "black", [] ],
+    [ "uno:7", "r1:1", "green", [] ],
+    [ "r1:2", "ledg:A", "green", [] ],
+    [ "ledg:C", "uno:GND.1", "black", [] ],
+    [ "uno:8", "r2:1", "red", [] ],
+    [ "r2:2", "ledr:A", "red", [] ],
+    [ "ledr:C", "uno:GND.1", "black", [] ],
+    [ "uno:A4", "lcd:SDA", "blue", [] ],
+    [ "uno:A5", "lcd:SCL", "yellow", [] ],
+    [ "lcd:VCC", "uno:5V", "red", [] ],
+    [ "lcd:GND", "uno:GND.2", "black", [] ]
+  ],
+  "dependencies": {}
+}
