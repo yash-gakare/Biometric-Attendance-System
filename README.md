@@ -4,7 +4,7 @@ Fingerprint-style access control with a user database and real-time logging, sim
 
 > Wokwi has no fingerprint-scanner part, so the sensor is emulated with push buttons. Each button is one finger.
 
-**Wokwi project link:** `<paste your link here>`
+**Wokwi project link:** 'https://wokwi.com/projects/483769812842533889'
 
 ## Components
 
@@ -29,7 +29,6 @@ Fingerprint-style access control with a user database and real-time logging, sim
 | A5 | LCD SCL |
 | 5V, GND | LCD VCC, GND |
 
-![Circuit](docs/circuit.png)
 
 ## How it works
 
@@ -54,7 +53,6 @@ Fingerprint-style access control with a user database and real-time logging, sim
 | 4 | Finger 1 again | Total accesses goes up by 1 | |
 | 5 | Unknown | `ACCESS DENIED`, red LED | |
 
-Sample log (paste yours):
 
 ```
 Biometric system started
@@ -68,4 +66,4 @@ Replace `scanFinger()` with the Adafruit_Fingerprint library on an R307 sensor (
 
 ## Files
 
-`sketch.ino`, `diagram.json`, `libraries.txt`, `README.md`, `docs/` (screenshots, video)
+`sketch.ino`, `diagram.json`, `libraries.txt`, `README.md`
